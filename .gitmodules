@@ -1,0 +1,3 @@
+[submodule "Synthetic-Population"]
+	path = Synthetic-Population
+	url = https://github.com/jonasschiller/DUT-Synthetic-Population
